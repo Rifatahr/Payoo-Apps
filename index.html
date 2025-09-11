@@ -1,11 +1,51 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Index</title>
+    <title>Payoo MFS</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
+
 <body>
-    
+    <main class="flex justify-center">
+        <div class="mockup-phone bg-[#f4f5f7]">
+            <div class="mockup-phone-camera"></div>
+            <div class="mockup-phone-display text-black grid place-content-center">
+
+                <!-- Account balance -->
+                <div class="stats shadow bg-white text-center">
+                    <div class="stat">
+                        <div class="stat-title text-xl ">Account balance</div>
+                        <div id="account-balance" class="stat-value">89400</div>
+
+                    </div>
+                </div>
+                <div class="divider"></div>
+
+                <!-- add money form start -->
+                <div class="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
+                    <div class="card-body">
+                        <fieldset class="fieldset">
+                            <label class="label">Amount</label>
+                            <input id="input-add-money" type="text" class="input" placeholder="Enter the Amount" />
+                            <label class="label">4 Digit Pin </label>
+                            <input id="input-pin-number" type="password" autocomplete="off"  class="input" placeholder="Enter 4 Digit Pin" />
+                            <button id="btn-add-money" class="btn btn-primary mt-4">Add Money</button>
+                        </fieldset>
+                    </div>
+                </div>
+                
+
+            </div>
+        </div>
+
+    </main>
+    <script src="js/addMoney.js"></script>
+
+
 </body>
+
 </html>
